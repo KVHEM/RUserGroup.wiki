@@ -122,19 +122,6 @@ hist(df$pct.spent,
 ### Function documentation
 We try to describe function purpose and properties in the definition. More can be found [here](http://r-pkgs.had.co.nz/man.html)
 
-*Example:*  
-
-#' Add together two numbers.
-#' 
-#' @param x A number.
-#' @param y A number.
-#' @return The sum of \code{x} and \code{y}.
-#' @examples
-#' add(1, 1)
-#' add(10, 1)
-add <- function(x, y) {
-  x + y
-}
 *Example:*      
 
 ```
