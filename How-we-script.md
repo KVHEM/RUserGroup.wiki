@@ -4,7 +4,8 @@ The specifics were discussed. Further changes are possible.
 ## **Notation**
 Use the snake notation in names -- separate the words with underscores.
 
-*example:*     
+*Example:*     
+
 `lower_case_with_underscores <- function(x)`
 
 ## **Line length**
