@@ -76,7 +76,8 @@ if (condition) {
 
 *Example:*  
 
-`PIXEL_NORMALIZATION_FACTOR = 12.5
+```
+PIXEL_NORMALIZATION_FACTOR = 12.5
 PIXEL_OFFSET_FACTOR = 150
 
 for row_index in range(row_count):
@@ -88,15 +89,18 @@ for row_index in range(row_count):
             )
             transformed_pixel_array[row_index][column_index][color_channel_index] = (
                 normalized_pixel_value + PIXEL_OFFSET_FACTOR
-)`
+)
+```
 
 *instead of*
 
-`for i in range(n):
+```
+for i in range(n):
     for j in range(m):
         for k in range(l): 
             temp_value = X[i][j][k] * 12.5
-            new_array[i][j][k] = temp_value + 150`
+            new_array[i][j][k] = temp_value + 150
+```
 
 More can be found [here](https://towardsdatascience.com/data-scientists-your-variable-names-are-awful-heres-how-to-fix-them-89053d2855be).
 
