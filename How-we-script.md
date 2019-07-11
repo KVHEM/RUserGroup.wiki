@@ -1,4 +1,4 @@
-Different coders comes with different background. Readability of code is much improved, if common ground is set. Coding according to common standards eases presentation of the code outside the group / department.
+Different coders comes with different background. Readability of code is much improved, if common ground is set. Coding according to common standards eases presentation of the code outside the group.
 
 ## **Notation**
 
